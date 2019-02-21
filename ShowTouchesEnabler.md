@@ -1,5 +1,3 @@
-# Welcome to ShowTouchesEnabler Official INFO
-
 ## What the app does
 This app just enables 'Show Touches' or 'Show Taps' option [found in Settings/Developer Options] in one click.
 
